@@ -1,0 +1,25 @@
+[project]
+name = "frc-scorer"
+version = "0.1.0"
+description = "Video-based fuel scoring analyzer for FRC 2026 REBUILT matches"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "easyocr>=1.7.2",
+  "numpy>=2.2.4",
+  "opencv-python>=4.11.0.86",
+  "pillow>=11.1.0",
+  "scipy>=1.15.2",
+  "torch>=2.6.0",
+]
+
+[project.scripts]
+frc-scorer = "frc_scorer.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = true
+
